@@ -26,3 +26,15 @@ class Film extends Media {
     print('Ceci est un Film : $titre durée de $dureeMinutes minutes.');
   }
 }
+
+void main() {
+  var catalogue = <Media>[
+    Livre('Le retour au pays', 'Nelson mandela'),
+    Film('iron man', 2022),
+    Livre('2020', 'Obama'),
+    Film('Interstellar', 169),
+  ];
+ for (var m in catalogue) {
+    m.afficherType();
+  }
+}

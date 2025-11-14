@@ -17,3 +17,11 @@ class Compte {
     }
   }
 }
+
+void main() {
+  var compte = Compte('578998400', 10.0);
+  print('Solde initial : ${compte.solde}');
+  compte.depot(111.25);
+  print('Solde après dépôt : ${compte.solde}');
+  compte.depot(-270); 
+}

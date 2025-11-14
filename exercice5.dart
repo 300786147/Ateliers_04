@@ -16,3 +16,12 @@ class Cercle extends Forme {
  @override
   double calculerAire() => PI * rayon * rayon;
 }
+
+
+class Rectangle extends Forme {
+  final double longueur, largeur;
+  Rectangle(this.longueur, this.largeur);
+
+  @override
+  double calculerAire() => longueur * largeur;
+}

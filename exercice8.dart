@@ -20,9 +20,23 @@ class Livre {
   }
 }
 
-  void main() {
-  var l1 = Livre('Le Monde', 'illiasa');
-  var r1 = Roman('un voyage en Afrique', 'shmurda', 'Policier');
-  var r2 = Roman('le tour d'Europe', 'Alkla', 'Aventure');
+class Roman extends Livre {
+  String genre;
+  Roman(String titre, String auteur, this.genre) : super(titre, auteur);
 
+  void afficherAvecGenre() {
+    print('Titre: $titre, Auteur: $auteur, Genre: $genre, Pages: $pages');
+  }
+}
 
+void main() {
+  var l1 = Livre('Le tour du Monde', 'Colomb');
+  var r1 = Roman('Tour Afrique', 'charles', 'Policier');
+  var r2 = Roman('le prince de new york', 'Teddy', 'Aventure');
+
+  l1.afficherInfos();
+  r1.afficherAvecGenre();
+  r2.afficherAvecGenre();
+
+  Livre.afficherTotal();
+}
